@@ -15,13 +15,15 @@
  */
 class Solution {
     public boolean isSameTree(TreeNode p, TreeNode q) {
+        
         if(p == null || q == null){
             return p == q;
         }
 
-        boolean  isleftsame = isSameTree(p.left,q.left);
-        boolean  isrightsame = isSameTree(p.right,q.right);
+        boolean leftsame = isSameTree(p.left, q.left);
+        boolean rightsame = isSameTree(p.right,q.right);
 
-        return isleftsame && isrightsame && p.val == q.val;
+boolean ans = leftsame && rightsame && p.val == q.val;
+        return ans;
     }
 }
