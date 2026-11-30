@@ -480,6 +480,7 @@ Leetcode Important Interview Famous Questions
 | [0101-symmetric-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0101-symmetric-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0111-minimum-depth-of-binary-tree) |
+| [0112-path-sum](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0112-path-sum) |
 | [0226-invert-binary-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0226-invert-binary-tree) |
 | [0590-n-ary-tree-postorder-traversal](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0590-n-ary-tree-postorder-traversal) |
 ## Depth-First Search
@@ -489,6 +490,7 @@ Leetcode Important Interview Famous Questions
 | [0101-symmetric-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0101-symmetric-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0111-minimum-depth-of-binary-tree) |
+| [0112-path-sum](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0112-path-sum) |
 | [0226-invert-binary-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0226-invert-binary-tree) |
 | [0590-n-ary-tree-postorder-traversal](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0590-n-ary-tree-postorder-traversal) |
 ## Breadth-First Search
@@ -498,6 +500,7 @@ Leetcode Important Interview Famous Questions
 | [0101-symmetric-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0101-symmetric-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0111-minimum-depth-of-binary-tree) |
+| [0112-path-sum](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0112-path-sum) |
 | [0226-invert-binary-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0226-invert-binary-tree) |
 ## Binary Tree
 |  |
@@ -506,6 +509,7 @@ Leetcode Important Interview Famous Questions
 | [0101-symmetric-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0101-symmetric-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0111-minimum-depth-of-binary-tree) |
+| [0112-path-sum](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0112-path-sum) |
 | [0226-invert-binary-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0226-invert-binary-tree) |
 ## Minimax
 |  |
