@@ -511,6 +511,7 @@ Leetcode Important Interview Famous Questions
 | [0199-binary-tree-right-side-view](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0199-binary-tree-right-side-view) |
 | [0222-count-complete-tree-nodes](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0222-count-complete-tree-nodes) |
 | [0226-invert-binary-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0226-invert-binary-tree) |
+| [0230-kth-smallest-element-in-a-bst](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0590-n-ary-tree-postorder-traversal](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0590-n-ary-tree-postorder-traversal) |
 | [0700-search-in-a-binary-search-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0700-search-in-a-binary-search-tree) |
@@ -529,6 +530,7 @@ Leetcode Important Interview Famous Questions
 | [0145-binary-tree-postorder-traversal](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0145-binary-tree-postorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0199-binary-tree-right-side-view) |
 | [0226-invert-binary-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0226-invert-binary-tree) |
+| [0230-kth-smallest-element-in-a-bst](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0590-n-ary-tree-postorder-traversal](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0590-n-ary-tree-postorder-traversal) |
 | [1302-deepest-leaves-sum](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/1302-deepest-leaves-sum) |
@@ -565,6 +567,7 @@ Leetcode Important Interview Famous Questions
 | [0199-binary-tree-right-side-view](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0199-binary-tree-right-side-view) |
 | [0222-count-complete-tree-nodes](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0222-count-complete-tree-nodes) |
 | [0226-invert-binary-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0226-invert-binary-tree) |
+| [0230-kth-smallest-element-in-a-bst](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0700-search-in-a-binary-search-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0701-insert-into-a-binary-search-tree) |
@@ -737,6 +740,7 @@ Leetcode Important Interview Famous Questions
 |  |
 | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0230-kth-smallest-element-in-a-bst](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0700-search-in-a-binary-search-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0701-insert-into-a-binary-search-tree) |
 <!---LeetCode Topics End-->
