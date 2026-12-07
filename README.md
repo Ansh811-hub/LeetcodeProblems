@@ -521,6 +521,7 @@ Leetcode Important Interview Famous Questions
 | [0700-search-in-a-binary-search-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0701-insert-into-a-binary-search-tree) |
 | [1302-deepest-leaves-sum](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/1302-deepest-leaves-sum) |
+| [2331-evaluate-boolean-binary-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/2331-evaluate-boolean-binary-tree) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -542,6 +543,7 @@ Leetcode Important Interview Famous Questions
 | [0543-diameter-of-binary-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0543-diameter-of-binary-tree) |
 | [0590-n-ary-tree-postorder-traversal](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0590-n-ary-tree-postorder-traversal) |
 | [1302-deepest-leaves-sum](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/1302-deepest-leaves-sum) |
+| [2331-evaluate-boolean-binary-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/2331-evaluate-boolean-binary-tree) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -585,6 +587,7 @@ Leetcode Important Interview Famous Questions
 | [0700-search-in-a-binary-search-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0701-insert-into-a-binary-search-tree) |
 | [1302-deepest-leaves-sum](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/1302-deepest-leaves-sum) |
+| [2331-evaluate-boolean-binary-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/2331-evaluate-boolean-binary-tree) |
 ## Minimax
 |  |
 | ------- |
