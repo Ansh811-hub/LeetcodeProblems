@@ -252,6 +252,7 @@ Leetcode Important Interview Famous Questions
 | [0070-climbing-stairs](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0413-arithmetic-slices](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0413-arithmetic-slices) |
 | [0494-target-sum](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0494-target-sum) |
 | [0509-fibonacci-number](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0509-fibonacci-number) |
@@ -511,6 +512,7 @@ Leetcode Important Interview Famous Questions
 | [0110-balanced-binary-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0110-balanced-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0112-path-sum) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0129-sum-root-to-leaf-numbers](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0129-sum-root-to-leaf-numbers) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0145-binary-tree-postorder-traversal) |
@@ -537,6 +539,7 @@ Leetcode Important Interview Famous Questions
 | [0110-balanced-binary-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0110-balanced-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0112-path-sum) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0129-sum-root-to-leaf-numbers](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0129-sum-root-to-leaf-numbers) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0145-binary-tree-postorder-traversal) |
@@ -581,6 +584,7 @@ Leetcode Important Interview Famous Questions
 | [0110-balanced-binary-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0110-balanced-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0112-path-sum) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0129-sum-root-to-leaf-numbers](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0129-sum-root-to-leaf-numbers) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0145-binary-tree-postorder-traversal) |
@@ -771,5 +775,6 @@ Leetcode Important Interview Famous Questions
 ## DP on Trees
 |  |
 | ------- |
+| [0124-binary-tree-maximum-path-sum](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0543-diameter-of-binary-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0543-diameter-of-binary-tree) |
 <!---LeetCode Topics End-->
