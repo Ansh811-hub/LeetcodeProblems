@@ -521,6 +521,7 @@ Leetcode Important Interview Famous Questions
 | [0222-count-complete-tree-nodes](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0222-count-complete-tree-nodes) |
 | [0226-invert-binary-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0226-invert-binary-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0230-kth-smallest-element-in-a-bst) |
+| [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0337-house-robber-iii](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0337-house-robber-iii) |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0530-minimum-absolute-difference-in-bst) |
@@ -548,6 +549,7 @@ Leetcode Important Interview Famous Questions
 | [0199-binary-tree-right-side-view](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0199-binary-tree-right-side-view) |
 | [0226-invert-binary-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0226-invert-binary-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0230-kth-smallest-element-in-a-bst) |
+| [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0337-house-robber-iii](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0337-house-robber-iii) |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0530-minimum-absolute-difference-in-bst) |
@@ -595,6 +597,7 @@ Leetcode Important Interview Famous Questions
 | [0222-count-complete-tree-nodes](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0222-count-complete-tree-nodes) |
 | [0226-invert-binary-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0226-invert-binary-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0230-kth-smallest-element-in-a-bst) |
+| [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0337-house-robber-iii](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0337-house-robber-iii) |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0530-minimum-absolute-difference-in-bst) |
@@ -773,6 +776,7 @@ Leetcode Important Interview Famous Questions
 | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0230-kth-smallest-element-in-a-bst) |
+| [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0530-minimum-absolute-difference-in-bst) |
 | [0700-search-in-a-binary-search-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0701-insert-into-a-binary-search-tree) |
@@ -782,4 +786,12 @@ Leetcode Important Interview Famous Questions
 | [0124-binary-tree-maximum-path-sum](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0337-house-robber-iii](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0337-house-robber-iii) |
 | [0543-diameter-of-binary-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0543-diameter-of-binary-tree) |
+## Binary Lifting
+|  |
+| ------- |
+| [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
+## Lowest Common Ancestor
+|  |
+| ------- |
+| [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 <!---LeetCode Topics End-->
