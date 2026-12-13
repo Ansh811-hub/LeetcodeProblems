@@ -228,6 +228,7 @@ Leetcode Important Interview Famous Questions
 | [0976-largest-perimeter-triangle](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0976-largest-perimeter-triangle) |
 | [1015-smallest-integer-divisible-by-k](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/1015-smallest-integer-divisible-by-k) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/1295-find-numbers-with-even-number-of-digits) |
+| [1323-maximum-69-number](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/1323-maximum-69-number) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1486-xor-operation-in-an-array](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/1486-xor-operation-in-an-array) |
 | [1512-number-of-good-pairs](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/1512-number-of-good-pairs) |
@@ -491,6 +492,7 @@ Leetcode Important Interview Famous Questions
 | [0881-boats-to-save-people](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0881-boats-to-save-people) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0976-largest-perimeter-triangle](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0976-largest-perimeter-triangle) |
+| [1323-maximum-69-number](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/1323-maximum-69-number) |
 | [1663-smallest-string-with-a-given-numeric-value](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/1663-smallest-string-with-a-given-numeric-value) |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/1877-minimize-maximum-pair-sum-in-array) |
 | [1903-largest-odd-number-in-string](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/1903-largest-odd-number-in-string) |
