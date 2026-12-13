@@ -156,6 +156,7 @@ Leetcode Important Interview Famous Questions
 | [2185-counting-words-with-a-given-prefix](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/2185-counting-words-with-a-given-prefix) |
 | [2239-find-closest-number-to-zero](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/2239-find-closest-number-to-zero) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
+| [2455-average-value-of-even-numbers-that-are-divisible-by-three](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/2455-average-value-of-even-numbers-that-are-divisible-by-three) |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
 | [2574-left-and-right-sum-differences](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/2574-left-and-right-sum-differences) |
 | [2656-maximum-sum-with-exactly-k-elements](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/2656-maximum-sum-with-exactly-k-elements) |
@@ -235,6 +236,7 @@ Leetcode Important Interview Famous Questions
 | [2169-count-operations-to-obtain-zero](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/2169-count-operations-to-obtain-zero) |
 | [2235-add-two-integers](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/2235-add-two-integers) |
 | [2413-smallest-even-multiple](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/2413-smallest-even-multiple) |
+| [2455-average-value-of-even-numbers-that-are-divisible-by-three](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/2455-average-value-of-even-numbers-that-are-divisible-by-three) |
 | [2469-convert-the-temperature](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/2469-convert-the-temperature) |
 | [2591-distribute-money-to-maximum-children](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/2591-distribute-money-to-maximum-children) |
 | [2652-sum-multiples](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/2652-sum-multiples) |
