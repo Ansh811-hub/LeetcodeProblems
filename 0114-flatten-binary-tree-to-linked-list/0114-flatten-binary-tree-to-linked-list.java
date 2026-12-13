@@ -1,17 +1,32 @@
 class Solution {
-    TreeNode prev = null;
-
     public void flatten(TreeNode root) {
-        if (root == null) {
-            return;
+
+        ArrayList<TreeNode> list = new ArrayList<>();
+
+        preorder(root, list);
+
+        for (int i = 0; i < list.size() - 1; i++) {
+
+            TreeNode curr = list.get(i);
+
+            curr.left = null;
+            curr.right = list.get(i + 1);
         }
 
-        flatten(root.right);
-        flatten(root.left);
+        if (!list.isEmpty()) {
+            TreeNode last = list.get(list.size() - 1);
+            last.left = null;
+            last.right = null;
+        }
+    }
 
-        root.right = prev;
-        root.left = null;
+    void preorder(TreeNode root, ArrayList<TreeNode> list) {
 
-        prev = root;
+        if (root == null) return;
+
+        list.add(root);
+
+        preorder(root.left, list);
+        preorder(root.right, list);
     }
 }
