@@ -344,6 +344,7 @@ Leetcode Important Interview Famous Questions
 | [0451-sort-characters-by-frequency](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0451-sort-characters-by-frequency) |
 | [0496-next-greater-element-i](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0496-next-greater-element-i) |
 | [0771-jewels-and-stones](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0771-jewels-and-stones) |
+| [0863-all-nodes-distance-k-in-binary-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0961-n-repeated-element-in-size-2n-array](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0961-n-repeated-element-in-size-2n-array) |
 | [1015-smallest-integer-divisible-by-k](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/1015-smallest-integer-divisible-by-k) |
 | [1331-rank-transform-of-an-array](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/1331-rank-transform-of-an-array) |
@@ -550,6 +551,7 @@ Leetcode Important Interview Famous Questions
 | [0662-maximum-width-of-binary-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0662-maximum-width-of-binary-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0701-insert-into-a-binary-search-tree) |
+| [0863-all-nodes-distance-k-in-binary-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0897-increasing-order-search-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0897-increasing-order-search-tree) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1302-deepest-leaves-sum](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/1302-deepest-leaves-sum) |
@@ -581,6 +583,7 @@ Leetcode Important Interview Famous Questions
 | [0543-diameter-of-binary-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0543-diameter-of-binary-tree) |
 | [0590-n-ary-tree-postorder-traversal](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0590-n-ary-tree-postorder-traversal) |
 | [0662-maximum-width-of-binary-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0662-maximum-width-of-binary-tree) |
+| [0863-all-nodes-distance-k-in-binary-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0897-increasing-order-search-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0897-increasing-order-search-tree) |
 | [1302-deepest-leaves-sum](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/1302-deepest-leaves-sum) |
 | [2331-evaluate-boolean-binary-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/2331-evaluate-boolean-binary-tree) |
@@ -600,6 +603,7 @@ Leetcode Important Interview Famous Questions
 | [0515-find-largest-value-in-each-tree-row](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0530-minimum-absolute-difference-in-bst) |
 | [0662-maximum-width-of-binary-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0662-maximum-width-of-binary-tree) |
+| [0863-all-nodes-distance-k-in-binary-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [1302-deepest-leaves-sum](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/1302-deepest-leaves-sum) |
 ## Binary Tree
 |  |
@@ -635,6 +639,7 @@ Leetcode Important Interview Famous Questions
 | [0662-maximum-width-of-binary-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0662-maximum-width-of-binary-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0701-insert-into-a-binary-search-tree) |
+| [0863-all-nodes-distance-k-in-binary-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0897-increasing-order-search-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0897-increasing-order-search-tree) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1302-deepest-leaves-sum](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/1302-deepest-leaves-sum) |
