@@ -445,6 +445,7 @@ Leetcode Important Interview Famous Questions
 | [0590-n-ary-tree-postorder-traversal](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0590-n-ary-tree-postorder-traversal) |
 | [0678-valid-parenthesis-string](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0678-valid-parenthesis-string) |
 | [0856-score-of-parentheses](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0856-score-of-parentheses) |
+| [0897-increasing-order-search-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0897-increasing-order-search-tree) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
@@ -546,6 +547,7 @@ Leetcode Important Interview Famous Questions
 | [0662-maximum-width-of-binary-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0662-maximum-width-of-binary-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0701-insert-into-a-binary-search-tree) |
+| [0897-increasing-order-search-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0897-increasing-order-search-tree) |
 | [1302-deepest-leaves-sum](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/1302-deepest-leaves-sum) |
 | [2331-evaluate-boolean-binary-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/2331-evaluate-boolean-binary-tree) |
 ## Depth-First Search
@@ -574,6 +576,7 @@ Leetcode Important Interview Famous Questions
 | [0543-diameter-of-binary-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0543-diameter-of-binary-tree) |
 | [0590-n-ary-tree-postorder-traversal](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0590-n-ary-tree-postorder-traversal) |
 | [0662-maximum-width-of-binary-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0662-maximum-width-of-binary-tree) |
+| [0897-increasing-order-search-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0897-increasing-order-search-tree) |
 | [1302-deepest-leaves-sum](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/1302-deepest-leaves-sum) |
 | [2331-evaluate-boolean-binary-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/2331-evaluate-boolean-binary-tree) |
 ## Breadth-First Search
@@ -626,6 +629,7 @@ Leetcode Important Interview Famous Questions
 | [0662-maximum-width-of-binary-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0662-maximum-width-of-binary-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0701-insert-into-a-binary-search-tree) |
+| [0897-increasing-order-search-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0897-increasing-order-search-tree) |
 | [1302-deepest-leaves-sum](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/1302-deepest-leaves-sum) |
 | [2331-evaluate-boolean-binary-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/2331-evaluate-boolean-binary-tree) |
 ## Minimax
@@ -803,6 +807,7 @@ Leetcode Important Interview Famous Questions
 | [0530-minimum-absolute-difference-in-bst](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0530-minimum-absolute-difference-in-bst) |
 | [0700-search-in-a-binary-search-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0701-insert-into-a-binary-search-tree) |
+| [0897-increasing-order-search-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0897-increasing-order-search-tree) |
 ## DP on Trees
 |  |
 | ------- |
