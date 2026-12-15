@@ -131,6 +131,7 @@ Leetcode Important Interview Famous Questions
 | [0961-n-repeated-element-in-size-2n-array](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0961-n-repeated-element-in-size-2n-array) |
 | [0973-k-closest-points-to-origin](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0973-k-closest-points-to-origin) |
 | [0976-largest-perimeter-triangle](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0976-largest-perimeter-triangle) |
+| [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1331-rank-transform-of-an-array](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/1331-rank-transform-of-an-array) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/1346-check-if-n-and-its-double-exist) |
@@ -447,6 +448,7 @@ Leetcode Important Interview Famous Questions
 | [0856-score-of-parentheses](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0856-score-of-parentheses) |
 | [0897-increasing-order-search-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0897-increasing-order-search-tree) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+| [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1021-remove-outermost-parentheses](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
@@ -548,6 +550,7 @@ Leetcode Important Interview Famous Questions
 | [0700-search-in-a-binary-search-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0701-insert-into-a-binary-search-tree) |
 | [0897-increasing-order-search-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0897-increasing-order-search-tree) |
+| [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1302-deepest-leaves-sum](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/1302-deepest-leaves-sum) |
 | [2331-evaluate-boolean-binary-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/2331-evaluate-boolean-binary-tree) |
 ## Depth-First Search
@@ -630,6 +633,7 @@ Leetcode Important Interview Famous Questions
 | [0700-search-in-a-binary-search-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0701-insert-into-a-binary-search-tree) |
 | [0897-increasing-order-search-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0897-increasing-order-search-tree) |
+| [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1302-deepest-leaves-sum](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/1302-deepest-leaves-sum) |
 | [2331-evaluate-boolean-binary-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/2331-evaluate-boolean-binary-tree) |
 ## Minimax
@@ -741,6 +745,7 @@ Leetcode Important Interview Famous Questions
 | ------- |
 | [0496-next-greater-element-i](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0503-next-greater-element-ii) |
+| [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -808,6 +813,7 @@ Leetcode Important Interview Famous Questions
 | [0700-search-in-a-binary-search-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0701-insert-into-a-binary-search-tree) |
 | [0897-increasing-order-search-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0897-increasing-order-search-tree) |
+| [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 ## DP on Trees
 |  |
 | ------- |
