@@ -519,6 +519,7 @@ Leetcode Important Interview Famous Questions
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0094-binary-tree-inorder-traversal) |
+| [0098-validate-binary-search-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0098-validate-binary-search-tree) |
 | [0099-recover-binary-search-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0099-recover-binary-search-tree) |
 | [0100-same-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0101-symmetric-tree) |
@@ -557,6 +558,7 @@ Leetcode Important Interview Famous Questions
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0094-binary-tree-inorder-traversal) |
+| [0098-validate-binary-search-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0098-validate-binary-search-tree) |
 | [0099-recover-binary-search-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0099-recover-binary-search-tree) |
 | [0100-same-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0101-symmetric-tree) |
@@ -603,6 +605,7 @@ Leetcode Important Interview Famous Questions
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0094-binary-tree-inorder-traversal) |
+| [0098-validate-binary-search-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0098-validate-binary-search-tree) |
 | [0099-recover-binary-search-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0099-recover-binary-search-tree) |
 | [0100-same-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0101-symmetric-tree) |
@@ -805,6 +808,7 @@ Leetcode Important Interview Famous Questions
 ## Binary Search Tree
 |  |
 | ------- |
+| [0098-validate-binary-search-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0098-validate-binary-search-tree) |
 | [0099-recover-binary-search-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0099-recover-binary-search-tree) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0230-kth-smallest-element-in-a-bst) |
