@@ -72,6 +72,7 @@ Leetcode Important Interview Famous Questions
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2185-counting-words-with-a-given-prefix](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/2185-counting-words-with-a-given-prefix) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/3884-first-matching-character-from-both-ends) |
 ## Array
 |  |
@@ -201,6 +202,7 @@ Leetcode Important Interview Famous Questions
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [2706-buy-two-chocolates](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/2706-buy-two-chocolates) |
 | [3536-maximum-product-of-two-digits](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/3536-maximum-product-of-two-digits) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3634-minimum-removals-to-balance-array](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/3634-minimum-removals-to-balance-array) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3731-find-missing-elements](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/3731-find-missing-elements) |
@@ -356,6 +358,7 @@ Leetcode Important Interview Famous Questions
 | [1512-number-of-good-pairs](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/1512-number-of-good-pairs) |
 | [1748-sum-of-unique-elements](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/1748-sum-of-unique-elements) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3731-find-missing-elements](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/3731-find-missing-elements) |
 ## Divide and Conquer
 |  |
@@ -395,6 +398,7 @@ Leetcode Important Interview Famous Questions
 | [1512-number-of-good-pairs](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/1512-number-of-good-pairs) |
 | [1748-sum-of-unique-elements](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/1748-sum-of-unique-elements) |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Quickselect
 |  |
 | ------- |
@@ -507,6 +511,7 @@ Leetcode Important Interview Famous Questions
 | [2591-distribute-money-to-maximum-children](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/2591-distribute-money-to-maximum-children) |
 | [2656-maximum-sum-with-exactly-k-elements](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/2656-maximum-sum-with-exactly-k-elements) |
 | [2706-buy-two-chocolates](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/2706-buy-two-chocolates) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3745-maximize-expression-of-three-elements](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/3745-maximize-expression-of-three-elements) |
 ## String Matching
