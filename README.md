@@ -52,6 +52,7 @@ Leetcode Important Interview Famous Questions
 | [0434-number-of-segments-in-a-string](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0434-number-of-segments-in-a-string) |
 | [0451-sort-characters-by-frequency](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0451-sort-characters-by-frequency) |
 | [0459-repeated-substring-pattern](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0459-repeated-substring-pattern) |
+| [0500-keyboard-row](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0500-keyboard-row) |
 | [0678-valid-parenthesis-string](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0678-valid-parenthesis-string) |
 | [0771-jewels-and-stones](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0771-jewels-and-stones) |
 | [0796-rotate-string](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0796-rotate-string) |
@@ -117,6 +118,7 @@ Leetcode Important Interview Famous Questions
 | [0485-max-consecutive-ones](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0485-max-consecutive-ones) |
 | [0494-target-sum](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0494-target-sum) |
 | [0496-next-greater-element-i](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0496-next-greater-element-i) |
+| [0500-keyboard-row](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0500-keyboard-row) |
 | [0503-next-greater-element-ii](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0503-next-greater-element-ii) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0540-single-element-in-a-sorted-array) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0628-maximum-product-of-three-numbers) |
@@ -347,6 +349,7 @@ Leetcode Important Interview Famous Questions
 | [0383-ransom-note](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0383-ransom-note) |
 | [0451-sort-characters-by-frequency](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0451-sort-characters-by-frequency) |
 | [0496-next-greater-element-i](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0496-next-greater-element-i) |
+| [0500-keyboard-row](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0500-keyboard-row) |
 | [0771-jewels-and-stones](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0771-jewels-and-stones) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0961-n-repeated-element-in-size-2n-array](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0961-n-repeated-element-in-size-2n-array) |
