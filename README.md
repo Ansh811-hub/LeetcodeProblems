@@ -167,6 +167,7 @@ Leetcode Important Interview Famous Questions
 | [2656-maximum-sum-with-exactly-k-elements](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/2656-maximum-sum-with-exactly-k-elements) |
 | [2706-buy-two-chocolates](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/2706-buy-two-chocolates) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/2778-sum-of-squares-of-special-elements) |
+| [2799-count-complete-subarrays-in-an-array](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/2799-count-complete-subarrays-in-an-array) |
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
 | [3634-minimum-removals-to-balance-array](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/3634-minimum-removals-to-balance-array) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/3727-maximum-alternating-sum-of-squares) |
@@ -361,6 +362,7 @@ Leetcode Important Interview Famous Questions
 | [1512-number-of-good-pairs](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/1512-number-of-good-pairs) |
 | [1748-sum-of-unique-elements](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/1748-sum-of-unique-elements) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
+| [2799-count-complete-subarrays-in-an-array](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/2799-count-complete-subarrays-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3731-find-missing-elements](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/3731-find-missing-elements) |
 ## Divide and Conquer
@@ -757,6 +759,7 @@ Leetcode Important Interview Famous Questions
 | [0643-maximum-average-subarray-i](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0643-maximum-average-subarray-i) |
 | [0658-find-k-closest-elements](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0658-find-k-closest-elements) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
+| [2799-count-complete-subarrays-in-an-array](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/2799-count-complete-subarrays-in-an-array) |
 | [3634-minimum-removals-to-balance-array](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/3634-minimum-removals-to-balance-array) |
 ## Monotonic Stack
 |  |
