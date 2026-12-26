@@ -126,6 +126,7 @@ Leetcode Important Interview Famous Questions
 | [0658-find-k-closest-elements](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0658-find-k-closest-elements) |
 | [0704-binary-search](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0724-find-pivot-index) |
+| [0812-largest-triangle-area](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0812-largest-triangle-area) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0860-lemonade-change](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0860-lemonade-change) |
 | [0877-stone-game](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0877-stone-game) |
@@ -231,6 +232,7 @@ Leetcode Important Interview Famous Questions
 | [0509-fibonacci-number](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0509-fibonacci-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0628-maximum-product-of-three-numbers) |
 | [0633-sum-of-square-numbers](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0633-sum-of-square-numbers) |
+| [0812-largest-triangle-area](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0812-largest-triangle-area) |
 | [0877-stone-game](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0877-stone-game) |
 | [0973-k-closest-points-to-origin](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0973-k-closest-points-to-origin) |
 | [0976-largest-perimeter-triangle](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0976-largest-perimeter-triangle) |
@@ -775,6 +777,7 @@ Leetcode Important Interview Famous Questions
 ## Geometry
 |  |
 | ------- |
+| [0812-largest-triangle-area](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0812-largest-triangle-area) |
 | [0973-k-closest-points-to-origin](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0973-k-closest-points-to-origin) |
 ## K-D Tree
 |  |
@@ -853,5 +856,6 @@ Leetcode Important Interview Famous Questions
 ## Polygons
 |  |
 | ------- |
+| [0812-largest-triangle-area](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0812-largest-triangle-area) |
 | [0976-largest-perimeter-triangle](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0976-largest-perimeter-triangle) |
 <!---LeetCode Topics End-->
