@@ -262,6 +262,7 @@ Leetcode Important Interview Famous Questions
 | [3536-maximum-product-of-two-digits](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/3536-maximum-product-of-two-digits) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/3658-gcd-of-odd-and-even-sums) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3848-check-digitorial-permutation](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/3848-check-digitorial-permutation) |
 | [3870-count-commas-in-range](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/3870-count-commas-in-range) |
 | [3871-count-commas-in-range-ii](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/3871-count-commas-in-range-ii) |
 | [3918-sum-of-primes-between-number-and-its-reverse](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/3918-sum-of-primes-between-number-and-its-reverse) |
@@ -410,6 +411,7 @@ Leetcode Important Interview Famous Questions
 | [1748-sum-of-unique-elements](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/1748-sum-of-unique-elements) |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3848-check-digitorial-permutation](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/3848-check-digitorial-permutation) |
 ## Quickselect
 |  |
 | ------- |
