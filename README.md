@@ -174,6 +174,7 @@ Leetcode Important Interview Famous Questions
 | [2799-count-complete-subarrays-in-an-array](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/2799-count-complete-subarrays-in-an-array) |
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
 | [3634-minimum-removals-to-balance-array](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/3634-minimum-removals-to-balance-array) |
+| [3689-maximum-total-subarray-value-i](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/3689-maximum-total-subarray-value-i) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3731-find-missing-elements](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/3731-find-missing-elements) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
@@ -535,6 +536,7 @@ Leetcode Important Interview Famous Questions
 | [2656-maximum-sum-with-exactly-k-elements](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/2656-maximum-sum-with-exactly-k-elements) |
 | [2706-buy-two-chocolates](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/2706-buy-two-chocolates) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3689-maximum-total-subarray-value-i](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/3689-maximum-total-subarray-value-i) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3745-maximize-expression-of-three-elements](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/3745-maximize-expression-of-three-elements) |
 ## String Matching
