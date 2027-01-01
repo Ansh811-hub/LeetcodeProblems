@@ -103,6 +103,7 @@ Leetcode Important Interview Famous Questions
 | [0136-single-number](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0136-single-number) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0164-maximum-gap](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0164-maximum-gap) |
+| [0169-majority-element](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0189-rotate-array) |
 | [0209-minimum-size-subarray-sum](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0209-minimum-size-subarray-sum) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0215-kth-largest-element-in-an-array) |
@@ -190,6 +191,7 @@ Leetcode Important Interview Famous Questions
 | [0056-merge-intervals](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0075-sort-colors) |
 | [0164-maximum-gap](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0164-maximum-gap) |
+| [0169-majority-element](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0242-valid-anagram) |
@@ -351,6 +353,7 @@ Leetcode Important Interview Famous Questions
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0141-linked-list-cycle](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0142-linked-list-cycle-ii) |
+| [0169-majority-element](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0202-happy-number) |
 | [0217-contains-duplicate](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0219-contains-duplicate-ii) |
@@ -383,6 +386,7 @@ Leetcode Important Interview Famous Questions
 | [0053-maximum-subarray](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0053-maximum-subarray) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0169-majority-element](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0169-majority-element) |
 | [0191-number-of-1-bits](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0191-number-of-1-bits) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0347-top-k-frequent-elements) |
@@ -407,6 +411,7 @@ Leetcode Important Interview Famous Questions
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0169-majority-element) |
 | [0347-top-k-frequent-elements](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0347-top-k-frequent-elements) |
 | [0383-ransom-note](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0383-ransom-note) |
 | [0451-sort-characters-by-frequency](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0451-sort-characters-by-frequency) |
@@ -878,4 +883,8 @@ Leetcode Important Interview Famous Questions
 | ------- |
 | [0812-largest-triangle-area](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0812-largest-triangle-area) |
 | [0976-largest-perimeter-triangle](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0976-largest-perimeter-triangle) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
