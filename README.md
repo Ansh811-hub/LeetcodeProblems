@@ -894,4 +894,8 @@ Leetcode Important Interview Famous Questions
 | ------- |
 | [0169-majority-element](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0229-majority-element-ii) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
