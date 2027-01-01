@@ -101,6 +101,7 @@ Leetcode Important Interview Famous Questions
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0136-single-number](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0136-single-number) |
+| [0152-maximum-product-subarray](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0152-maximum-product-subarray) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0164-maximum-gap](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0164-maximum-gap) |
 | [0169-majority-element](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0169-majority-element) |
@@ -283,6 +284,7 @@ Leetcode Important Interview Famous Questions
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0124-binary-tree-maximum-path-sum) |
+| [0152-maximum-product-subarray](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0152-maximum-product-subarray) |
 | [0337-house-robber-iii](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0337-house-robber-iii) |
 | [0413-arithmetic-slices](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0413-arithmetic-slices) |
 | [0494-target-sum](https://github.com/Ansh811-hub/LeetcodeProblems/tree/master/0494-target-sum) |
