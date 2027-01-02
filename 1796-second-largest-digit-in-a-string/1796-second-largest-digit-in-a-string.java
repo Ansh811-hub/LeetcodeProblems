@@ -1,5 +1,3 @@
-import java.util.*;
-
 class Solution {
     public int secondHighest(String s) {
         HashSet<Integer> set = new HashSet<>();
